@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roast"
+  short_description: "Roast ideas across evidence, trends, and go-to-market"
+  default_prompt: "Use $roast to pressure-test this idea with the eight-member council across evidence, industry signals, future trends, and go-to-market."
