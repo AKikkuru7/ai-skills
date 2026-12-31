@@ -10,11 +10,35 @@ grills the portfolio the way they will, fixes what it finds, and proves the prin
 
 Reference files (read when the step needs them):
 - `references/award-criteria.md` — every judged award, rule A201, the feedback-form scale
-- `references/winning-techniques.md` — what Worlds/Regional winners do, with team numbers
-- `references/case-study-23511.md` — one Worlds team's portfolio across five versions: what to change between events,
-  page-by-page models for every award, pit banners
+- `references/winning-techniques.md` — techniques that win judged awards, page by page
+- `references/between-events.md` — what to change after every tournament, and a checklist for a mature portfolio
 - `references/layout-and-print.md` — type scale, px↔pt, image dpi, Fusion 360 capture, file size, print check
 - `scripts/ep_qa.py` — automated print QA for a PDF or HTML pages
+
+## Ground rule: show the change, get a yes, then edit
+The portfolio belongs to the team, and judges will question students about every word in it. So never change the
+portfolio (text, numbers, images, layout, page order, fonts, colors) without the user's permission. Before any edit:
+
+1. **Show each change as before → after**, grouped by page, in a table the user can scan:
+
+   | # | Page | What | Before | After | Why |
+   |---|---|---|---|---|---|
+   | 1 | 12 Transfer | Caption | "position tracking" (clipped) | "Physics aiming + tracking" | Text was cut off in print |
+   | 2 | 9 CAD | Image | hook render, 355 px (118 dpi) | recaptured render, 2400 px | Blurry in print |
+   | 3 | 2 Team | New box | (none) | Judging Highlights box, pages + 2 claims per award | Think "easy to find" |
+
+   Quote the exact current text and the exact new text. For images and layout, name the file or element and give its
+   size, position or crop before and after (or show a preview). For anything removed, show what disappears.
+2. **Ask which changes to make**: all, some by number, or none. Let them edit the wording. Put the question last, on its
+   own line.
+3. **Make only the approved changes**, exactly as approved. If while editing you find something else that should change,
+   stop and propose it the same way; don't slip it in.
+4. **Report what was changed**, by number, and anything you couldn't do.
+
+Approval covers only the changes it names, not later ones. Checking, measuring and proposing need no permission; editing
+does. If the user is away (an unattended or scheduled run), prepare the proposal table and stop; edit nothing. If they say
+"just fix it" or "don't ask", still show the before → after table of what you changed when you finish, so they can
+undo anything.
 
 ## 1. Get the facts first
 - Season and game name (criteria and award names change; check the current manual if unsure).
@@ -51,7 +75,8 @@ Use the techniques in `references/winning-techniques.md`. The highest-value ones
 - Team-process iterations ("last year X failed, so this year we changed Y"), goals marked Ongoing/Reached,
   learning levels for members, feeder loop, retained/new counts for mentors and sponsors, one-line testimonials.
 Write for a smart 12-year-old: result first, plain words, a unit and a comparison on every number, short bullets.
-Keep the team's voice, spelling convention and color scheme; change only what's asked or clearly needed.
+Keep the team's voice, spelling convention and color scheme; propose every fix as before → after and change only what the
+user approves (see the ground rule).
 
 ## 4. Run the print QA (every time the layout changes)
 ```bash
@@ -74,7 +99,7 @@ image, the fix is recapturing it larger (see the Fusion 360 guide in `layout-and
 hides something important, make a collage or change the box's aspect ratio instead of cropping harder.
 
 ## 5. Between events: update, don't restart
-Winning teams revise the same portfolio after every tournament (see `case-study-23511.md`). After each event:
+Winning teams revise the same portfolio after every tournament (see `between-events.md`). After each event:
 - replace every placeholder or estimate with a measured number; never ship "~x" or an unmeasured "3× faster";
 - add a "design requirements revisions" note from match review and the version it led to;
 - update goal status, impact counters, KPI charts (add the new event's data point) and the "firsts" list;
@@ -94,6 +119,7 @@ against your copy, and merge — never overwrite someone's newer edit. Edit only
 other copies alone. Keep backups of pages you remove.
 
 ## Output
-Give the team: the rubric table (award → evidence → gap → fix), the list of fixes made or proposed in priority order with
-what data each needs, the QA result (FAIL/WARN counts and what was fixed), and a dated plan to the event (content changes →
+Give the team: the rubric table (award → evidence → gap → fix), the proposed fixes as a before → after table in priority
+order with what data each needs (waiting for approval, per the ground rule above), after approval the list of what was
+changed, the QA result (FAIL/WARN counts and what was fixed), and a dated plan to the event (content changes →
 data from team → integrate → full rubric + print check → interview practice).
