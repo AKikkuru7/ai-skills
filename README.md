@@ -48,7 +48,7 @@ Two versions of the same skill:
 ```
 grill-ep/
   SKILL.md                         the method Claude follows
-  references/                      award criteria, winning techniques, 23511 case study, layout and print
+  references/                      award criteria, winning techniques, updating between events, layout and print
   scripts/ep_qa.py                 print QA script
 roast/
   Claude-Code/SKILL.md
